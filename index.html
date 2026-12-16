@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -5,60 +6,559 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Anitha Vallapuzha — PHP and Laravel Developer with 10+ years of experience.">
 <title>Anitha Vallapuzha | PHP &amp; Laravel Developer</title>
+
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
 <style>
-:root{--navy:#101b2b;--navy2:#1b3045;--teal:#4ed5c1;--ink:#172436;--muted:#68788b;--pale:#f3f7fa}
-*{scroll-behavior:smooth}body{font-family:'DM Sans',sans-serif;color:var(--ink)}h1,h2,h3,.navbar-brand{font-family:'Manrope',sans-serif}
-.navbar{background:rgba(16,27,43,.98)}.navbar-brand{font-weight:800;letter-spacing:.03em}.navbar-brand span{color:var(--teal)}.nav-link{color:#dbe4ec!important}.nav-link:hover{color:var(--teal)!important}
-.hero{background:radial-gradient(circle at 85% 15%,#285466 0,transparent 32%),linear-gradient(130deg,var(--navy),var(--navy2));color:white;padding:112px 0 100px}.eyebrow,.kicker{color:#0c9f90;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.hero .eyebrow{color:var(--teal)}.hero h1{font-size:clamp(2.7rem,6vw,4.8rem);font-weight:800;letter-spacing:-.05em;line-height:1.08}.hero h1 span{color:var(--teal)}.hero p{color:#c5d1dd;max-width:680px;font-size:1.1rem;line-height:1.8}
-.btn-teal{background:var(--teal);border:1px solid var(--teal);color:#102337;font-weight:700;padding:.8rem 1.2rem}.btn-teal:hover{background:#75e5d5;color:#102337;border-color:#75e5d5}
-section{padding:82px 0}.soft{background:var(--pale)}.section-title{font-weight:800;letter-spacing:-.04em;font-size:clamp(2rem,4vw,2.8rem);margin:.55rem 0 1rem}.lead-copy{color:var(--muted);line-height:1.85;max-width:740px}
-.panel,.service,.project,.reason{height:100%;background:white;border:1px solid #e5ecf1;border-radius:18px;padding:25px;box-shadow:0 12px 34px rgba(20,43,65,.045)}.icon{height:46px;width:46px;border-radius:13px;background:#e4faf5;color:#087f75;display:grid;place-items:center;font-weight:800;margin-bottom:18px}.panel p,.service p,.project p,.reason p{color:var(--muted);line-height:1.7;margin-bottom:0}
-.skill{display:inline-block;background:white;border:1px solid #e2eaf0;border-radius:30px;padding:9px 14px;margin:4px;font-size:.9rem;font-weight:600;color:#33465b}
-.project{border-top:3px solid var(--teal)}.tag{display:inline-block;background:#e4faf5;color:#087f75;border-radius:30px;padding:5px 9px;font-size:.75rem;font-weight:700;margin:9px 3px 0 0}
-.contact{background:linear-gradient(130deg,var(--navy),#1c3a50);border-radius:24px;padding:40px;color:#fff}.contact p{color:#c5d1dd}.contact a{color:#fff;text-decoration:none;font-weight:700;overflow-wrap:anywhere}.contact a:hover{color:var(--teal)}footer{background:#0c1725;color:#b2c0cd;padding:24px 0;font-size:.9rem}
-@media(max-width:767px){.hero{padding:86px 0 72px}section{padding:65px 0}.contact{padding:27px}}
+:root{
+--navy:#101b2b;
+--navy2:#1b3045;
+--teal:#4ed5c1;
+--ink:#172436;
+--muted:#68788b;
+--pale:#f3f7fa
+}
+
+*{scroll-behavior:smooth}
+
+body{
+font-family:'DM Sans',sans-serif;
+color:var(--ink)
+}
+
+h1,h2,h3,.navbar-brand{
+font-family:'Manrope',sans-serif
+}
+
+.navbar{background:rgba(16,27,43,.98)}
+.navbar-brand{font-weight:800;letter-spacing:.03em}
+.navbar-brand span{color:var(--teal)}
+.nav-link{color:#dbe4ec!important}
+.nav-link:hover{color:var(--teal)!important}
+
+.hero{
+background:radial-gradient(circle at 85% 15%,#285466 0,transparent 32%),linear-gradient(130deg,var(--navy),var(--navy2));
+color:white;
+padding:112px 0 100px
+}
+
+.eyebrow,.kicker{
+color:#0c9f90;
+font-size:.78rem;
+font-weight:800;
+letter-spacing:.16em;
+text-transform:uppercase
+}
+
+.hero .eyebrow{color:var(--teal)}
+
+.hero h1{
+font-size:clamp(2.7rem,6vw,4.8rem);
+font-weight:800;
+letter-spacing:-.05em;
+line-height:1.08
+}
+
+.hero h1 span{color:var(--teal)}
+
+.hero p{
+color:#c5d1dd;
+max-width:680px;
+font-size:1.1rem;
+line-height:1.8
+}
+
+.btn-teal{
+background:var(--teal);
+border:1px solid var(--teal);
+color:#102337;
+font-weight:700;
+padding:.8rem 1.2rem
+}
+
+.btn-teal:hover{
+background:#75e5d5;
+color:#102337;
+border-color:#75e5d5
+}
+
+section{padding:82px 0}
+.soft{background:var(--pale)}
+
+.section-title{
+font-weight:800;
+letter-spacing:-.04em;
+font-size:clamp(2rem,4vw,2.8rem);
+margin:.55rem 0 1rem
+}
+
+.lead-copy{
+color:var(--muted);
+line-height:1.85;
+max-width:740px
+}
+
+.panel,.service,.project,.reason{
+height:100%;
+background:white;
+border:1px solid #e5ecf1;
+border-radius:18px;
+padding:25px;
+box-shadow:0 12px 34px rgba(20,43,65,.045)
+}
+
+.icon{
+height:46px;
+width:46px;
+border-radius:13px;
+background:#e4faf5;
+color:#087f75;
+display:grid;
+place-items:center;
+font-weight:800;
+margin-bottom:18px
+}
+
+.panel p,.service p,.project p,.reason p{
+color:var(--muted);
+line-height:1.7;
+margin-bottom:0
+}
+
+.skill{
+display:inline-block;
+background:white;
+border:1px solid #e2eaf0;
+border-radius:30px;
+padding:9px 14px;
+margin:4px;
+font-size:.9rem;
+font-weight:600;
+color:#33465b
+}
+
+.project{border-top:3px solid var(--teal)}
+
+.tag{
+display:inline-block;
+background:#e4faf5;
+color:#087f75;
+border-radius:30px;
+padding:5px 9px;
+font-size:.75rem;
+font-weight:700;
+margin:9px 3px 0 0
+}
+
+.contact{
+background:linear-gradient(130deg,var(--navy),#1c3a50);
+border-radius:24px;
+padding:40px;
+color:#fff
+}
+
+.contact p{color:#c5d1dd}
+
+.contact a{
+color:#fff;
+text-decoration:none;
+font-weight:700;
+overflow-wrap:anywhere
+}
+
+.contact a:hover{color:var(--teal)}
+
+footer{
+background:#0c1725;
+color:#b2c0cd;
+padding:24px 0;
+font-size:.9rem
+}
+
+@media(max-width:767px){
+.hero{padding:86px 0 72px}
+section{padding:65px 0}
+.contact{padding:27px}
+}
 </style>
 </head>
+
 <body>
+
+<!-- Navigation -->
 <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
-<div class="container"><a class="navbar-brand" href="#home">ANITHA <span>VALLAPUZHA</span></a>
-<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-<div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-<li class="nav-item"><a class="nav-link" href="#about">About</a></li><li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li><li class="nav-item"><a class="nav-link" href="#services">Services</a></li><li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li><li class="nav-item"><a class="nav-link" href="#why-me">Why Work With Me</a></li><li class="nav-item"><a class="btn btn-teal btn-sm ms-lg-2 mt-2 mt-lg-0" href="#contact">Contact</a></li>
-</ul></div></div></nav>
-<header class="hero" id="home"><div class="container"><div class="col-lg-10 px-0"><div class="eyebrow mb-3">Freelance PHP &amp; Laravel Developer</div><h1 class="mb-4">Building reliable web solutions with <span>PHP</span>.</h1><p class="mb-4">I'm Anitha Vallapuzha, a PHP developer with 10+ years of experience creating, improving and maintaining web applications for businesses.</p><a class="btn btn-teal me-2 mb-2" href="#contact">Let's Work Together</a><a class="btn btn-outline-light mb-2" href="#projects">Explore My Experience</a></div></div></header>
-<section id="about"><div class="container"><div class="row g-5 align-items-center"><div class="col-lg-7"><div class="kicker">A little about me</div><h2 class="section-title">Experienced development. Practical solutions.</h2><p class="lead-copy">I am a PHP developer with over 10 years of experience working on web applications and business solutions. My experience includes professional roles with software companies as well as independent freelance projects.</p><p class="lead-copy">I work with PHP, Laravel, CodeIgniter and MySQL to build backend functionality, develop REST APIs, integrate third-party services and support existing applications. I value clear communication, dependable delivery and maintainable solutions.</p></div><div class="col-lg-5"><div class="panel"><div class="icon">10+</div><h3 class="h5 fw-bold">Years of development experience</h3><p>Professional company experience combined with freelance development across different business domains.</p></div></div></div></div></section>
-<section class="soft" id="skills"><div class="container"><div class="kicker">Technical toolkit</div><h2 class="section-title">Technologies I work with</h2><p class="lead-copy mb-4">Tools and technologies I use to develop, integrate and maintain web applications.</p><div><span class="skill">PHP</span><span class="skill">Laravel</span><span class="skill">CodeIgniter</span><span class="skill">MySQL</span><span class="skill">WordPress</span><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span><span class="skill">jQuery</span><span class="skill">Bootstrap</span><span class="skill">AJAX</span><span class="skill">REST APIs</span><span class="skill">Git</span><span class="skill">cPanel</span><span class="skill">FTP / SSH</span></div></div></section>
-<section id="services"><div class="container"><div class="kicker">What I can help with</div><h2 class="section-title">Development services</h2><p class="lead-copy mb-5">Practical PHP development and ongoing technical support for new and existing web applications.</p><div class="row g-4">
-<div class="col-md-6 col-lg-4"><div class="service"><div class="icon">01</div><h3 class="h5 fw-bold">PHP &amp; Laravel Development</h3><p>Custom backend features, business logic, database-driven functionality and application development.</p></div></div>
-<div class="col-md-6 col-lg-4"><div class="service"><div class="icon">02</div><h3 class="h5 fw-bold">REST API Development</h3><p>API development and integration to connect websites, mobile applications and third-party services.</p></div></div>
-<div class="col-md-6 col-lg-4"><div class="service"><div class="icon">03</div><h3 class="h5 fw-bold">Bug Fixing &amp; Troubleshooting</h3><p>Investigating issues, fixing bugs and improving the stability of existing PHP applications.</p></div></div>
-<div class="col-md-6 col-lg-4"><div class="service"><div class="icon">04</div><h3 class="h5 fw-bold">Application Maintenance</h3><p>Ongoing updates, enhancements and technical support for websites and business applications.</p></div></div>
-<div class="col-md-6 col-lg-4"><div class="service"><div class="icon">05</div><h3 class="h5 fw-bold">Third-party Integrations</h3><p>Integrating services such as payment, SMS and logistics platforms into web applications.</p></div></div>
-<div class="col-md-6 col-lg-4"><div class="service"><div class="icon">06</div><h3 class="h5 fw-bold">Database &amp; Backend Support</h3><p>MySQL queries, database-driven features and backend improvements for existing systems.</p></div></div>
-</div></div></section>
-<section class="soft" id="projects"><div class="container"><div class="kicker">Selected project experience</div><h2 class="section-title">Business solutions I've worked on</h2><p class="lead-copy mb-5">A selection of project areas from my professional and freelance experience. Some work was completed as part of company teams.</p><div class="row g-4">
-<div class="col-md-6"><div class="project"><h3 class="h5 fw-bold">Locoff &amp; Business Locoff</h3><p>E-commerce and hyperlocal marketplace platforms, including backend features, retailer and user application support, APIs and service integrations.</p><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">REST APIs</span></div></div>
-<div class="col-md-6"><div class="project"><h3 class="h5 fw-bold">Geniecampus</h3><p>School management application involving backend functionality and database-driven modules.</p><span class="tag">PHP</span><span class="tag">CodeIgniter</span><span class="tag">MySQL</span></div></div>
-<div class="col-md-6"><div class="project"><h3 class="h5 fw-bold">MySocietyClub</h3><p>Society management application supporting residential community and administrative workflows.</p><span class="tag">PHP</span><span class="tag">CodeIgniter</span><span class="tag">MySQL</span></div></div>
-<div class="col-md-6"><div class="project"><h3 class="h5 fw-bold">Websites &amp; Booking Solutions</h3><p>Development and maintenance work on business websites, hotel booking functionality and e-commerce websites.</p><span class="tag">PHP</span><span class="tag">WordPress</span><span class="tag">MySQL</span></div></div>
-</div></div></section>
-<section id="why-me"><div class="container"><div class="kicker">Working together</div><h2 class="section-title">Why work with me?</h2><p class="lead-copy mb-5">I bring hands-on development experience and a practical approach to solving business requirements.</p><div class="row g-4">
-<div class="col-md-6 col-lg-3"><div class="reason"><div class="icon">10+</div><h3 class="h5 fw-bold">Experienced developer</h3><p>More than a decade of experience with PHP-based web applications.</p></div></div>
-<div class="col-md-6 col-lg-3"><div class="reason"><div class="icon">↗</div><h3 class="h5 fw-bold">Business-focused work</h3><p>Experience across e-commerce, education, marketplaces and business systems.</p></div></div>
-<div class="col-md-6 col-lg-3"><div class="reason"><div class="icon">{ }</div><h3 class="h5 fw-bold">Backend &amp; API skills</h3><p>Comfortable with backend development, database work and service integrations.</p></div></div>
-<div class="col-md-6 col-lg-3"><div class="reason"><div class="icon">✓</div><h3 class="h5 fw-bold">Ongoing support</h3><p>Available for enhancements, troubleshooting and maintenance of existing applications.</p></div></div>
-</div></div></section>
-<section class="soft" id="contact"><div class="container"><div class="contact"><div class="row align-items-center g-4"><div class="col-lg-7"><div class="eyebrow mb-2">Let's connect</div><h2 class="display-6 fw-bold mb-3">Have a PHP project in mind?</h2><p class="mb-0">Get in touch to discuss your project, development requirements or ongoing application support.</p></div><div class="col-lg-5">
-<div class="mb-3"><div class="small text-uppercase fw-bold mb-1" style="color:var(--teal)">Email</div><a href="mailto:anitha.vallapuzha@gmail.com">anitha.vallapuzha@gmail.com</a></div>
-<div class="mb-3"><div class="small text-uppercase fw-bold mb-1" style="color:var(--teal)">Phone</div><a href="tel:+919820346159">+91 9820346159</a></div>
-<div><div class="small text-uppercase fw-bold mb-1" style="color:var(--teal)">LinkedIn</div><a href="https://www.linkedin.com/in/anitha-vallapuzha-85359517" target="_blank" rel="noopener noreferrer">LinkedIn profile</a></div>
-</div></div></div></div></section>
-<footer><div class="container d-flex flex-column flex-md-row justify-content-between gap-2"><span>© <span id="year"></span> Anitha Vallapuzha. All rights reserved.</span><span>PHP &amp; Laravel Developer</span></div></footer>
+<div class="container">
+
+<a class="navbar-brand" href="#home">
+ANITHA <span>VALLAPUZHA</span>
+</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+<li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+<li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+<li class="nav-item"><a class="nav-link" href="#why-me">Why Work With Me</a></li>
+<li class="nav-item">
+<a class="btn btn-teal btn-sm ms-lg-2 mt-2 mt-lg-0" href="#contact">Contact</a>
+</li>
+</ul>
+</div>
+
+</div>
+</nav>
+
+<!-- Hero -->
+<header class="hero" id="home">
+<div class="container">
+<div class="col-lg-10 px-0">
+
+<div class="eyebrow mb-3">Freelance PHP &amp; Laravel Developer</div>
+
+<h1 class="mb-4">
+Building reliable web solutions with <span>PHP</span>.
+</h1>
+
+<p class="mb-4">
+I'm Anitha Vallapuzha, a PHP developer with 10+ years of experience creating, improving and maintaining web applications for businesses.
+</p>
+
+<a class="btn btn-teal me-2 mb-2" href="#contact">Let's Work Together</a>
+<a class="btn btn-outline-light mb-2" href="#projects">Explore My Experience</a>
+
+</div>
+</div>
+</header>
+
+<!-- About -->
+<section id="about">
+<div class="container">
+<div class="row g-5 align-items-center">
+
+<div class="col-lg-7">
+<div class="kicker">A little about me</div>
+
+<h2 class="section-title">Experienced development. Practical solutions.</h2>
+
+<p class="lead-copy">
+I am a PHP developer with over 10 years of experience working on web applications and business solutions. My experience includes professional roles with software companies as well as independent freelance projects.
+</p>
+
+<p class="lead-copy">
+I work with PHP, Laravel, CodeIgniter and MySQL to build backend functionality, develop REST APIs, integrate third-party services and support existing applications. I value clear communication, dependable delivery and maintainable solutions.
+</p>
+</div>
+
+<div class="col-lg-5">
+<div class="panel">
+<div class="icon">10+</div>
+<h3 class="h5 fw-bold">Years of development experience</h3>
+<p>Professional company experience combined with freelance development across different business domains.</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Skills -->
+<section class="soft" id="skills">
+<div class="container">
+
+<div class="kicker">Technical toolkit</div>
+<h2 class="section-title">Technologies I work with</h2>
+
+<p class="lead-copy mb-4">
+Tools and technologies I use to develop, integrate and maintain web applications.
+</p>
+
+<div>
+<span class="skill">PHP</span>
+<span class="skill">Laravel</span>
+<span class="skill">CodeIgniter</span>
+<span class="skill">MySQL</span>
+<span class="skill">WordPress</span>
+<span class="skill">HTML</span>
+<span class="skill">CSS</span>
+<span class="skill">JavaScript</span>
+<span class="skill">jQuery</span>
+<span class="skill">Bootstrap</span>
+<span class="skill">AJAX</span>
+<span class="skill">REST APIs</span>
+<span class="skill">Git</span>
+<span class="skill">cPanel</span>
+<span class="skill">FTP / SSH</span>
+</div>
+
+</div>
+</section>
+
+<!-- Services -->
+<section id="services">
+<div class="container">
+
+<div class="kicker">What I can help with</div>
+<h2 class="section-title">Development services</h2>
+
+<p class="lead-copy mb-5">
+Practical PHP development and ongoing technical support for new and existing web applications.
+</p>
+
+<div class="row g-4">
+
+<div class="col-md-6 col-lg-4">
+<div class="service">
+<div class="icon">01</div>
+<h3 class="h5 fw-bold">PHP &amp; Laravel Development</h3>
+<p>Custom backend features, business logic, database-driven functionality and application development.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="service">
+<div class="icon">02</div>
+<h3 class="h5 fw-bold">REST API Development</h3>
+<p>API development and integration to connect websites, mobile applications and third-party services.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="service">
+<div class="icon">03</div>
+<h3 class="h5 fw-bold">Bug Fixing &amp; Troubleshooting</h3>
+<p>Investigating issues, fixing bugs and improving the stability of existing PHP applications.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="service">
+<div class="icon">04</div>
+<h3 class="h5 fw-bold">Application Maintenance</h3>
+<p>Ongoing updates, enhancements and technical support for websites and business applications.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="service">
+<div class="icon">05</div>
+<h3 class="h5 fw-bold">Third-party Integrations</h3>
+<p>Integrating services such as payment, SMS and logistics platforms into web applications.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="service">
+<div class="icon">06</div>
+<h3 class="h5 fw-bold">Database &amp; Backend Support</h3>
+<p>MySQL queries, database-driven features and backend improvements for existing systems.</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Projects -->
+<section class="soft" id="projects">
+<div class="container">
+
+<div class="kicker">Selected project experience</div>
+
+<h2 class="section-title">Business solutions I've worked on</h2>
+
+<p class="lead-copy mb-5">
+A selection of project areas from my professional and freelance experience. Some work was completed as part of company teams.
+</p>
+
+<div class="row g-4">
+
+<!-- Project 1 -->
+<div class="col-md-6">
+<div class="project">
+<h3 class="h5 fw-bold">Locoff &amp; Business Locoff</h3>
+
+<p>
+E-commerce and hyperlocal marketplace platforms, including backend features, retailer and user application support, APIs and service integrations.
+</p>
+
+<span class="tag">PHP</span>
+<span class="tag">Laravel</span>
+<span class="tag">MySQL</span>
+<span class="tag">REST APIs</span>
+</div>
+</div>
+
+<!-- Project 2 -->
+<div class="col-md-6">
+<div class="project">
+<h3 class="h5 fw-bold">MySocietyClub</h3>
+
+<p>
+Society management application supporting residential community and administrative workflows.
+</p>
+
+<span class="tag">PHP</span>
+<span class="tag">CodeIgniter</span>
+<span class="tag">MySQL</span>
+</div>
+</div>
+
+<!-- Project 3: Websites and Booking -->
+<div class="col-md-6">
+<div class="project">
+
+<h3 class="h5 fw-bold">Websites &amp; Booking Solutions</h3>
+
+<p>
+Development and maintenance of business websites, hotel booking systems, online reservation platforms and e-commerce websites. Experience in building booking functionality, managing reservations and developing database-driven website features.
+</p>
+
+<span class="tag">PHP</span>
+<span class="tag">CodeIgniter</span>
+<span class="tag">WordPress</span>
+<span class="tag">MySQL</span>
+<span class="tag">HTML</span>
+<span class="tag">CSS</span>
+<span class="tag">JavaScript</span>
+
+</div>
+</div>
+
+<!-- Project 4: School Management, CRM and ERP -->
+<div class="col-md-6">
+<div class="project">
+
+<h3 class="h5 fw-bold">School Management, CRM &amp; ERP Solutions</h3>
+
+<p>
+Development of business management applications and customized software solutions, including school management systems, car booking platforms, bus booking systems, Customer Relationship Management (CRM) and Enterprise Resource Planning (ERP) applications. Involved in backend development, database management, business workflows and application functionality.
+</p>
+
+<span class="tag">PHP</span>
+<span class="tag">CodeIgniter</span>
+<span class="tag">Laravel</span>
+<span class="tag">MySQL</span>
+<span class="tag">Backend Development</span>
+<span class="tag">Database Management</span>
+
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Why Work With Me -->
+<section id="why-me">
+<div class="container">
+
+<div class="kicker">Working together</div>
+<h2 class="section-title">Why work with me?</h2>
+
+<p class="lead-copy mb-5">
+I bring hands-on development experience and a practical approach to solving business requirements.
+</p>
+
+<div class="row g-4">
+
+<div class="col-md-6 col-lg-3">
+<div class="reason">
+<div class="icon">10+</div>
+<h3 class="h5 fw-bold">Experienced developer</h3>
+<p>More than a decade of experience with PHP-based web applications.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="reason">
+<div class="icon">↗</div>
+<h3 class="h5 fw-bold">Business-focused work</h3>
+<p>Experience across e-commerce, education, marketplaces and business systems.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="reason">
+<div class="icon">{ }</div>
+<h3 class="h5 fw-bold">Backend &amp; API skills</h3>
+<p>Comfortable with backend development, database work and service integrations.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="reason">
+<div class="icon">✓</div>
+<h3 class="h5 fw-bold">Ongoing support</h3>
+<p>Available for enhancements, troubleshooting and maintenance of existing applications.</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Contact -->
+<section class="soft" id="contact">
+<div class="container">
+
+<div class="contact">
+<div class="row align-items-center g-4">
+
+<div class="col-lg-7">
+<div class="eyebrow mb-2">Let's connect</div>
+
+<h2 class="display-6 fw-bold mb-3">Have a PHP project in mind?</h2>
+
+<p class="mb-0">
+Get in touch to discuss your project, development requirements or ongoing application support.
+</p>
+</div>
+
+<div class="col-lg-5">
+
+<div class="mb-3">
+<div class="small text-uppercase fw-bold mb-1" style="color:var(--teal)">Email</div>
+<a href="mailto:anitha.vallapuzha@gmail.com">anitha.vallapuzha@gmail.com</a>
+</div>
+
+<div class="mb-3">
+<div class="small text-uppercase fw-bold mb-1" style="color:var(--teal)">Phone</div>
+<a href="tel:+919820346159">+91 9820346159</a>
+</div>
+
+<div>
+<div class="small text-uppercase fw-bold mb-1" style="color:var(--teal)">LinkedIn</div>
+<a href="https://www.linkedin.com/in/anitha-vallapuzha-85359517" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
+</div>
+
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- Footer -->
+<footer>
+<div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+<span>© <span id="year"></span> Anitha Vallapuzha. All rights reserved.</span>
+<span>PHP &amp; Laravel Developer</span>
+</div>
+</footer>
+
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body></html>
+
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+
+</body>
+</html>
